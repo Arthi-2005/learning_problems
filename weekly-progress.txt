@@ -1,0 +1,170 @@
+================================================================================
+        DN 5.0 DEEP SKILLING - WEEKLY PROGRESS TRACKER
+        Java FSE React | 7 Weeks Program
+================================================================================
+
+========================================
+WEEK 1 - Engineering Concepts (2 days)
+========================================
+[✓] Module 1: SOLID Principles
+    - SRP, OCP, LSP, ISP, DIP
+    - File: SOLIDPrinciples.java
+[✓] Module 1: Design Patterns
+    - Creational: Singleton, Factory, Builder
+    - Structural: Adapter, Decorator, Proxy
+    - Behavioral: Observer, Strategy, Command
+    - File: DesignPatterns.java
+
+Status: COMPLETED [===== 100% =====]
+
+========================================
+WEEK 2 - Programming Languages (3 days)
+========================================
+[✓] Module 2: Data Structures
+    - LinkedList, Stack, Queue, Binary Tree
+    - File: DataStructures.java
+[✓] Module 2: Algorithms
+    - Linear/Binary Search
+    - Bubble, Insertion, Quick, Merge, Heap Sort
+    - Complexity Analysis
+    - File: Algorithms.java
+[✓] Module 3: PL/SQL
+    - Blocks, Variables, IF/CASE/LOOP
+    - Cursors, Procedures, Functions
+    - Packages, Triggers, Exceptions
+    - File: plsql_exercises.sql
+
+Status: COMPLETED [===== 100% =====]
+
+========================================
+WEEK 3 - TDD + Spring Core
+========================================
+[✓] Module 4: TDD with JUnit 5
+    - Red-Green-Refactor cycle
+    - Assertions, @Test, @BeforeEach
+    - File: CalculatorTest.java
+[✓] Module 4: Mockito
+    - @Mock, @InjectMocks, verify, stubbing
+    - File: UserServiceTest.java
+[✓] Module 4: Lombok
+    - @Data, @Builder, @Slf4j, @NoArgsConstructor
+    - File: UserService.java
+[✓] Module 4: SLF4J + Logback
+    - logback.xml configuration
+[✓] Module 5: Spring Core & Maven
+    - IoC Container, @ComponentScan
+    - @Service, @Autowired, DI
+    - XML + Annotation config
+    - AOP concepts
+    - Files: AppConfig.java, EmailService.java
+            SmsService.java, NotificationClient.java
+
+Status: COMPLETED [===== 100% =====]
+
+========================================
+WEEK 4 - Spring Data JPA + SonarQube
+========================================
+[✓] Module 6: Spring Data JPA
+    - @Entity, @Table, @Id, relationships
+    - JpaRepository, derived queries
+    - @Query, custom queries
+    - CRUD operations
+    - Pagination (Pageable) & Sorting
+    - Entity Auditing (@CreatedDate)
+    - Files: Department.java, Employee.java
+            DepartmentRepository.java, EmployeeRepository.java
+            EmployeeService.java, EmployeeController.java
+[✓] Module 6b: SonarQube
+    - Architecture (Web, Compute, ES, DB)
+    - Maven integration, Quality Gates
+    - Metrics: complexity, coverage, smells
+    - File: sonarqube-setup-guide.md
+
+Status: COMPLETED [===== 100% =====]
+
+========================================
+WEEK 5 - REST + Microservices
+========================================
+[✓] Module 7: Spring REST
+    - @RestController, @RequestMapping
+    - DTO Validation (@Valid, @NotBlank)
+    - Global Exception Handler
+    - HATEOAS links
+    - Swagger/OpenAPI docs
+    - Spring Boot Actuator
+    - Files: ProductController.java, ProductDTO.java
+            GlobalExceptionHandler.java, RestApplication.java
+[✓] Module 8: Microservices
+    - Eureka Service Registry
+    - API Gateway routing
+    - Inter-service communication
+    - Circuit Breaker pattern
+    - Files: service-registry/, api-gateway/
+            user-service/, order-service/
+
+Status: COMPLETED [===== 100% =====]
+
+========================================
+WEEK 6 - React SPA + Debugging
+========================================
+[✓] Module 9: React
+    - Functional Components (Header, UserList, UserForm, UserDetail)
+    - Hooks: useState, useEffect
+    - Forms with Validation
+    - API calls with Fetch
+    - Conditional Rendering, Lists & Keys
+    - CSS styling
+    - Files: App.js, Header.js, UserList.js
+            UserForm.js, UserDetail.js, App.css
+[✓] Module 10: Debugging
+    - Chrome DevTools (Sources, Console, Breakpoints)
+    - VS Code Debugger (launch.json)
+    - React DevTools
+    - Error Boundaries
+    - File: debugging-exercises.md
+
+Status: COMPLETED [===== 100% =====]
+
+========================================
+WEEK 7 - Platforms + GenAI
+========================================
+[✓] Module 11: Git
+    - init, add, commit, branch, merge, remote
+    - File: git-exercises.md
+[✓] Module 12: CI/CD
+    - GitHub Actions pipeline (.yml)
+    - File: cicd-exercises.md
+[✓] Module 13: Docker
+    - Dockerfile, Docker Compose
+    - Networking, Volumes
+    - File: docker-exercises.md
+[✓] Module 14: Agile
+    - User Stories (INVEST, GWT)
+    - Sprint Planning, Velocity
+    - Scrum ceremonies
+    - File: agile-exercises.md
+[✓] Module 15: Cloud (AWS)
+    - EC2, S3, RDS, Lambda, VPC
+    - IaaS/PaaS/SaaS models
+    - File: cloud-exercises.md
+[✓] Module 16: GenAI
+    - Prompt Engineering (Zero-shot, Few-shot, CoT)
+    - GitHub Copilot setup & features
+    - Ethical considerations
+    - File: genai-exercises.md
+
+Status: COMPLETED [===== 100% =====]
+
+================================================================================
+                        PROGRAM COMPLETION SUMMARY
+================================================================================
+
+Total Weeks Covered  : 7 / 7
+Total Modules Done   : 17 (incl. SonarQube)
+Total Files Created  : 68
+Exercises Completed  : All mandatory + additional
+SME Sessions Attended: 7 / 7 (100%)
+Project Type         : Full Stack (Spring Boot + React)
+KBA Assessment       : Ready
+
+================================================================================
