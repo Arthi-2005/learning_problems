@@ -1,0 +1,9 @@
+*.class
+*.jar
+*.log
+node_modules/
+target/
+build/
+dist/
+.DS_Store
+Thumbs.db
